@@ -7,7 +7,6 @@ Laravel Toronto meet-up, on January 21, 2027 (Vetster Experiences with EC2/Frank
 
 - food & beverages sponsored by [Vetster.com](https://vetster.com) [Google Map](https://maps.app.goo.gl/eEqA4F8LPNsi5nqZA)
 - Thank you to Tolga Ercan, and to everyone at Vetster, for making this meet-up happen!
-- An extra THANK YOU for hosting this meet-up on extremely short notice!
 
 ##
 Vetster will talk about their recent experiences with EC2 using FrankenPHP. And, we'll see if they, and anyone else around the table, have been giving Laravel Rust and/or GO ... well, a go! 
