@@ -21,7 +21,7 @@ I am looking forward to seeing you!
 -Bob Bloom
 
 ##
-Meetup.com listing: [https://www.meetup.com/laravel-toronto/events/317122239/](https://www.meetup.com/laravel-toronto/events/317122239/)
+Meetup.com listing: [https://www.meetup.com/laravel-toronto/events/317784460/](https://www.meetup.com/laravel-toronto/events/317784460/)
 
 
 ## Links
