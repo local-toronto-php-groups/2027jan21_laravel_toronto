@@ -1,4 +1,4 @@
-![header_image](meetup_talks1.jpg)
+![header_image](frankenphp1.png)
 
 # Laravel Toronto meet-up, Jan 21/2027
 Laravel Toronto meet-up, on January 21, 2027 (Vetster Experiences with EC2/FrankenPHP &amp; Laravel Languages)
